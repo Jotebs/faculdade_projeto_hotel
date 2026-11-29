@@ -69,25 +69,23 @@ Os arquivos `.txt` armazenam os dados do hotel, e o programa também gera relat�
 
 ## ▶️ Como executar
 
-Clone o repositório:
+1. Clone o repositório:
 
-```bash
-git clone https://github.com/Jotebs/projeto_hotel.git
-```
+   ```bash
+   git clone https://github.com/Jotebs/projeto_hotel.git
+   ```
 
-Entre na pasta do projeto:
+2. Entre na pasta dos códigos:
 
-```bash
-cd projeto_hotel
-```
+   ```bash
+   cd projeto_hotel/codigos
+   ```
 
-Execute o programa:
+3. Execute o programa:
 
-```bash
-python main.py
-```
-
----
+   ```bash
+   python main.py
+   ```
 
 ## 🎯 Objetivo
 
