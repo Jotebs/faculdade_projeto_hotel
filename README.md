@@ -49,18 +49,21 @@ Durante o desenvolvimento deste projeto foram colocados em prática diversos con
 
 ---
 
-## 📂 Estrutura do Projeto
+## 📁 Estrutura do Projeto
 
 ```text
 projeto_hotel/
-│
-├── main.py
-├── Clientes.txt
-├── Apartamentos.txt
-├── Reservas.txt
-├── ReservaApartamentos.txt
-└── README.md
+├── codigos/
+│   ├── main.py
+│   ├── Clientes.txt
+│   ├── Apartamentos.txt
+│   ├── Reservas.txt
+│   └── ReservaApartamentos.txt
+├── README.md
+└── LICENSE
 ```
+
+Os arquivos `.txt` armazenam os dados do hotel, e o programa também gera relatórios em arquivos `.txt`.
 
 ---
 
